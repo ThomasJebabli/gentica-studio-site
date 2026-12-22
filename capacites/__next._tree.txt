@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/44ljx2nxwf1wm.css","style"]
+:HL["/_next/static/chunks/3fg6gazmakfyr.css","style"]
 :HL["/_next/static/chunks/22b50ochf149r.css","style"]
 :HL["/_next/static/chunks/0y0b4y8te7q9v.css","style"]
 :HL["/assets/fonts/SchibstedGrotesk-Variable.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
@@ -6,4 +6,4 @@
 :HL["/_next/static/chunks/07u8q86_bxrn8.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"capacites","h":64,"c":"$Q2"}]]
-0:{"b":"glT5bLZpwg_DwtUm9rHRN","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"4O-cn0Ml8QdfAbhBRF8NT","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
