@@ -1,0 +1,11 @@
+:HL["/_next/static/chunks/3qan_a06-5zgg.css","style"]
+:HL["/_next/static/chunks/13gg6_o5fotc0.css","style"]
+:HL["/_next/static/chunks/04fqf-1m0ujle.css","style"]
+:HL["/_next/static/chunks/2_vnynrsjqhp4.css","style"]
+:HL["/assets/fonts/SchibstedGrotesk-Variable.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/img/marque/gentica-studio.png","image"]
+:HL["/_next/static/chunks/07u8q86_bxrn8.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"veille-concurrentielle","s":["planche"]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"capacites","h":262208,"c":"$Q2"}]]
+0:{"b":"KwqK8h4IUNgx4BZBzmkhn","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
