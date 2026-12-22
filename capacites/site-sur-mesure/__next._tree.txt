@@ -1,11 +1,11 @@
-:HL["/_next/static/chunks/24o6lfltt6z6e.css","style"]
+:HL["/_next/static/chunks/2ragopvp7h7xb.css","style"]
 :HL["/_next/static/chunks/22b50ochf149r.css","style"]
 :HL["/_next/static/chunks/29cha95hl82ty.css","style"]
-:HL["/_next/static/chunks/2nyz9wcnf2yq6.css","style"]
+:HL["/_next/static/chunks/0y0b4y8te7q9v.css","style"]
 :HL["/assets/fonts/SchibstedGrotesk-Variable.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 :HL["/img/marque/gentica-studio.png","image"]
 :HL["/_next/static/chunks/07u8q86_bxrn8.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"site-sur-mesure","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"capacites","h":262208,"c":"$Q2"}]]
-0:{"b":"DDNnZlzNLWEeBewWHwHwS","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"xUs1fnDjOmP7BHzp9xj3p","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
