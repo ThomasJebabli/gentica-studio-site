@@ -1,9 +1,9 @@
-:HL["/_next/static/chunks/3qan_a06-5zgg.css","style"]
-:HL["/_next/static/chunks/0a6rwko548h8h.css","style"]
-:HL["/_next/static/chunks/13gg6_o5fotc0.css","style"]
+:HL["/_next/static/chunks/24o6lfltt6z6e.css","style"]
+:HL["/_next/static/chunks/353ky7vmn1nid.css","style"]
+:HL["/_next/static/chunks/22b50ochf149r.css","style"]
 :HL["/assets/fonts/SchibstedGrotesk-Variable.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 :HL["/img/marque/gentica-studio.png","image"]
 :HL["/_next/static/chunks/07u8q86_bxrn8.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"partenaires","h":64,"c":"$Q2"}]]
-0:{"b":"SSqffQfXnHDl4S8cNi4dm","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"DDNnZlzNLWEeBewWHwHwS","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
